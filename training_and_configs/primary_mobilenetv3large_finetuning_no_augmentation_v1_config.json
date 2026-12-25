@@ -1,0 +1,45 @@
+{
+  "experiment": "primary_mobilenetv3large_finetuning_no_augmentation_v1",
+  "seed": 42,
+  "ablation": {
+    "augmentation": false,
+    "change_from_main_model": "remove_training_augmentation"
+  },
+  "dataset": {
+    "name": "Project-AgML/maize_disease_classification",
+    "train_samples": 6548,
+    "validation_samples": 1401,
+    "test_samples_locked": 1407,
+    "split": "70/15/15",
+    "split_seed": 42
+  },
+  "input": {
+    "height": 224,
+    "width": 224,
+    "channels": 3,
+    "batch_size": 32,
+    "pixel_range": "0-255"
+  },
+  "model": {
+    "architecture": "MobileNetV3Large",
+    "weights": "ImageNet",
+    "fine_tune_last_n_layers": 30,
+    "total_parameters": 3119747,
+    "trainable_parameters": 1718115,
+    "non_trainable_parameters": 1401632
+  },
+  "training": {
+    "learning_rate": 1e-05,
+    "max_epochs": 10,
+    "steps_per_epoch": 205,
+    "validation_steps": 44,
+    "early_stopping_patience": 4,
+    "reduce_lr_factor": 0.2,
+    "reduce_lr_patience": 2,
+    "minimum_learning_rate": 1e-06
+  },
+  "test_policy": {
+    "evaluated_during_training": false,
+    "used_for_model_selection": false
+  }
+}

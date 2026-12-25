@@ -1,0 +1,19 @@
+{
+  "experiment_name": "primary_mobilenetv3large_head_training_v3",
+  "initial_learning_rate": 0.0001,
+  "maximum_epochs": 15,
+  "early_stopping_patience": 4,
+  "reduce_lr_factor": 0.2,
+  "reduce_lr_patience": 2,
+  "minimum_learning_rate": 1e-06,
+  "monitor_metric": "val_loss",
+  "checkpoint_mode": "min",
+  "save_best_only": true,
+  "restore_best_weights": true,
+  "backup_and_restore": false,
+  "test_set_used_during_training": false,
+  "checkpoint_path": "/content/drive/MyDrive/AgroVision_Ethiopia/02_Models/checkpoints/primary_mobilenetv3large_head_training_v3_best.keras",
+  "training_log_path": "/content/drive/MyDrive/AgroVision_Ethiopia/03_Experiments/primary_mobilenetv3large_head_training_v3_training_log.csv",
+  "history_path": "/content/drive/MyDrive/AgroVision_Ethiopia/03_Experiments/primary_mobilenetv3large_head_training_v3_history.json",
+  "summary_path": "/content/drive/MyDrive/AgroVision_Ethiopia/03_Experiments/primary_mobilenetv3large_head_training_v3_summary.json"
+}

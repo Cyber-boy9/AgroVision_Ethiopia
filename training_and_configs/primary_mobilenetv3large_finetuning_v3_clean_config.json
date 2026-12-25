@@ -1,0 +1,42 @@
+{
+  "experiment_name": "primary_mobilenetv3large_finetuning_v3_clean",
+  "stage": "fine_tuning",
+  "source_checkpoint": "/content/drive/MyDrive/AgroVision_Ethiopia/02_Models/checkpoints/primary_mobilenetv3large_head_training_v3_best.keras",
+  "seed": 42,
+  "model": "MobileNetV3Large",
+  "weights": "ImageNet",
+  "image_size": [
+    224,
+    224
+  ],
+  "batch_size": 32,
+  "classes": [
+    "Healthy",
+    "MLN",
+    "MSV"
+  ],
+  "learning_rate": 1e-05,
+  "maximum_epochs": 10,
+  "layers_to_unfreeze": 30,
+  "actual_trainable_backbone_layers": 30,
+  "total_parameters": 3119747,
+  "trainable_parameters": 1718115,
+  "train_samples": 6548,
+  "validation_samples": 1401,
+  "train_steps_per_epoch": 205,
+  "validation_steps": 44,
+  "augmentation": {
+    "horizontal_flip": true,
+    "rotation": 0.1,
+    "zoom": 0.1,
+    "contrast": 0.1
+  },
+  "test_set_used": false,
+  "test_set_used_for_selection": false,
+  "callbacks": [
+    "ModelCheckpoint",
+    "EarlyStopping",
+    "ReduceLROnPlateau",
+    "CSVLogger"
+  ]
+}
