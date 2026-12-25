@@ -1,0 +1,5 @@
+# Enough to run scripts/reproduce_results.py and scripts/make_workflow_figure.py
+numpy
+pandas
+scipy
+matplotlib

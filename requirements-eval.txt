@@ -1,0 +1,6 @@
+# Additionally needed to re-run the model: scripts/evaluate_model.py and scripts/robustness_rerun.py
+# The paper's runs used Python 3.13 and TensorFlow 2.20.0; the scripts were checked against TensorFlow 2.22.
+-r requirements.txt
+tensorflow>=2.20
+datasets
+pillow
