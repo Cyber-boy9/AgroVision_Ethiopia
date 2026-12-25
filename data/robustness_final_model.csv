@@ -1,0 +1,9 @@
+condition,accuracy_pct,delta_pp,mean_confidence_pct,recall_healthy_pct,recall_mln_pct,recall_msv_pct
+Clean,95.02,0.00,95.54,99.57,93.83,91.72
+Dark (0.70x),94.60,-0.43,94.81,99.78,93.83,90.20
+Bright (1.30x),92.96,-2.06,93.82,98.70,88.48,91.94
+Blur (sigma=0.8),92.25,-2.77,91.10,97.40,92.80,86.49
+Blur (sigma=1.5),88.49,-6.54,85.29,91.99,89.51,83.88
+JPEG-style Q70,93.18,-1.85,92.94,95.02,95.68,88.67
+JPEG-style Q40,94.74,-0.28,95.19,98.48,95.88,89.76
+Composite (recipe not archived),72.92,-22.10,83.88,46.32,97.74,73.42
