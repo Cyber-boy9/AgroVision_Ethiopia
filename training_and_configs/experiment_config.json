@@ -1,0 +1,84 @@
+{
+    "project": {
+        "name": "AgroVision Ethiopia",
+        "version": "1.0",
+        "seed": 42
+    },
+    "image": {
+        "size": [
+            224,
+            224
+        ],
+        "channels": 3
+    },
+    "dataset_split": {
+        "train": 0.7,
+        "validation": 0.15,
+        "test": 0.15
+    },
+    "training": {
+        "batch_size": 32,
+        "initial_learning_rate": 0.0001,
+        "fine_tune_learning_rate": 1e-05,
+        "initial_epochs": 15,
+        "fine_tune_epochs": 10,
+        "early_stopping_patience": 4
+    },
+    "model": {
+        "name": "MobileNetV3Large",
+        "weights": "imagenet",
+        "dropout_rate": 0.2,
+        "dense_units": 128,
+        "fine_tune_last_n_layers": 30
+    },
+    "augmentation": {
+        "horizontal_flip": true,
+        "rotation_factor": 0.1,
+        "zoom_factor": 0.1,
+        "contrast_factor": 0.1
+    },
+    "primary_dataset": {
+        "name": "East African Maize Disease Dataset",
+        "classes": [
+            "Healthy",
+            "MLN",
+            "MSV"
+        ],
+        "role": "primary"
+    },
+    "secondary_dataset": {
+        "name": "Corn or Maize Leaf Disease Dataset",
+        "classes": [
+            "Blight",
+            "Common_Rust",
+            "Gray_Leaf_Spot",
+            "Healthy"
+        ],
+        "role": "secondary"
+    },
+    "evaluation_metrics": [
+        "accuracy",
+        "precision_macro",
+        "recall_macro",
+        "f1_macro",
+        "confusion_matrix"
+    ],
+    "additional_analyses": [
+        "roc_auc",
+        "precision_recall_curve",
+        "calibration",
+        "robustness",
+        "ablation",
+        "gradcam",
+        "error_analysis",
+        "inference_efficiency"
+    ],
+    "experiment_policy": {
+        "independent_test_set": true,
+        "use_test_set_for_model_selection": false,
+        "save_checkpoints_to_drive": true,
+        "record_environment": true,
+        "record_dataset_manifest": true,
+        "reproducible_splits": true
+    }
+}
